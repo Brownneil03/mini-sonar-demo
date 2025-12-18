@@ -1,0 +1,46 @@
+# Maven build
+/target/
+
+# Maven release/versions plugin
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Logs and reports
+*.log
+hs_err_pid*
+replay_pid*
+/jacoco.exec
+/site/
+
+# Java class files
+*.class
+
+# IDE files
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+/.idea/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+/.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
